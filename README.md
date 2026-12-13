@@ -4,6 +4,8 @@
 
 > **参考视频 → 音画节拍拆解 → 角色 IP 替换与质感统一 → Blender MCP 1:1 场景/动作复刻 → 几何与成片量化验收**  
 > Agent Skill for 1:1 3D video remake & character swap via Blender MCP — supports **Antigravity (Nano Banana)** & **Codex / ChatGPT**.
+>
+> **推荐主模型**：强烈推荐使用 **`chatgpt-6.3-astra` 及以上**模型运行本 Skill；**其他模型效果不保证**（如空间理解、Blender 建模/绑定精度、防穿模控制与多轮质检稳定性均可能明显下降）。
 
 ---
 
@@ -29,14 +31,15 @@
 
 ## 环境要求
 
-1. **Agent 运行环境**（二选一即可）：
+1. **推荐主模型**：**`chatgpt-6.3-astra` 及以上**（其他模型不保证 1:1 复刻精度、绑定质量与稳定性）。
+2. **Agent 运行环境**（二选一即可）：
    * [Google Antigravity](https://antigravity.google/)（内置 `image-generator` / Nano Banana 生图与改图能力）
    * OpenAI Codex / ChatGPT（搭配支持 `gpt-image-2.6` 的生图工具，或使用手动补图回退模式）
-2. **Blender 4.x / 5.x + Blender MCP**：
+3. **Blender 4.x / 5.x + Blender MCP**：
    * 本机安装 Blender，并配置可用的 Blender MCP 服务（提供 `get_addon_status`、`get_scene_info`、`execute_blender_code`、`look` 等工具）。
    * 如需运行亚帧几何检测（`inspect_geometry.py`），确保命令行可直接调用 `blender`。
-3. **FFmpeg & ffprobe**：需安装并加入系统 `PATH`。
-4. **Python 3.10+** 及成片校验依赖：
+4. **FFmpeg & ffprobe**：需安装并加入系统 `PATH`。
+5. **Python 3.10+** 及成片校验依赖：
    ```bash
    pip install -r requirements.txt
    ```

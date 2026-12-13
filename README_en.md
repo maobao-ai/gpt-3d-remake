@@ -4,6 +4,8 @@
 
 > **Reference 3D Video → Audio/Beat Analysis → Character IP Swap & 3D Material Matching → Blender MCP 1:1 Rebuild → Quantitative Geometry & Delivery QA**  
 > Agent Skill for 1:1 3D video remake & character swap via Blender MCP — supports **Antigravity (Nano Banana)** & **Codex / ChatGPT**.
+>
+> **Recommended Model**: **`chatgpt-6.3-astra` or above** is strongly recommended for running this skill. **Results and 1:1 fidelity are not guaranteed on other models** (spatial reasoning, Blender modeling/rigging accuracy, anti-clipping control, and multi-stage QA consistency may degrade significantly).
 
 ---
 
@@ -29,14 +31,15 @@
 
 ## Requirements
 
-1. **Agent Environment** (either one):
+1. **Recommended Agent Model**: **`chatgpt-6.3-astra` or above** (results and 1:1 accuracy are not guaranteed on other models).
+2. **Agent Environment** (either one):
    * [Google Antigravity](https://antigravity.google/) (built-in `image-generator` / Nano Banana for image generation & editing)
    * OpenAI Codex / ChatGPT (paired with an eligible `gpt-image-2.6` image tool, or manual prompt-and-resume fallback)
-2. **Blender 4.x / 5.x + Blender MCP**:
+3. **Blender 4.x / 5.x + Blender MCP**:
    * Local Blender installation with an active Blender MCP server (`get_addon_status`, `get_scene_info`, `execute_blender_code`, `look`, etc.).
    * `blender` CLI accessible if running headless sub-frame geometry checks (`inspect_geometry.py`).
-3. **FFmpeg & ffprobe**: Installed and available in your system `PATH`.
-4. **Python 3.10+** & delivery verification dependencies:
+4. **FFmpeg & ffprobe**: Installed and available in your system `PATH`.
+5. **Python 3.10+** & delivery verification dependencies:
    ```bash
    pip install -r requirements.txt
    ```
