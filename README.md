@@ -133,4 +133,4 @@ blender-3d-remake/
 ## Author
 
 * X (Twitter): [@maobao_ai](https://x.com/maobao_ai)
-* License: [MIT](LICENSE)
+* License: [Apache-2.0](LICENSE)
