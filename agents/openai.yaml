@@ -1,0 +1,8 @@
+interface:
+  display_name: "Blender 3D Remake"
+  short_description: "Recreate 3D videos in Blender with optional character swaps."
+  brand_color: "#FF6A3D"
+  default_prompt: "Use $blender-3d-remake to recreate this 3D video in Blender while preserving its timing, staging and synchronized audio."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,50 @@
+# Fill from the selected inputs and measured reference. Leave inapplicable lists empty.
+video_remake_mapping:
+  source_video: null
+  work_dir: null
+  input_mode: null  # original, comparison_sheet, solo_character_images, redesign_from_video, mixed
+  audio_mode: null  # with_audio, no_audio
+  audio_source: null  # embedded, external, none
+  source_audio: null
+  extracted_audio: null
+  audio_sync: {start_frame: 1, speed: 1.0, added_offset_sec: 0}
+  audio_peaks_json: null
+  video_spec:
+    width: null
+    height: null
+    fps: null
+    fps_fraction: null
+    total_frames: null
+    duration_sec: null
+    shots: []  # first, last, camera, transition, observed cues and uncertainties
+  subjects: []  # Scene elements, including directly recreated background extras and creatures
+  visual_checks: []  # object_id, shot, frames, source, preview, decoded, evidence, status, residuals
+  action_bindings: []  # shot, interval, actor, action, target, local_frame, control, evidence, uncertainty
+  detail_reviews: []  # track_id, frames, source_observation, user_override, attachment, reused_ranges, decoded_evidence, uncertainties
+  casting:
+    status: not_required  # not_required, awaiting_choice, awaiting_assets, confirmed
+    source_ids: []
+    supplied_ids: []
+    choice: null  # supply, generate_all, lead_then_generate, user_mapping
+    assignments: {}  # source ID -> replacement ID
+    pending_ids: []
+  image_prompts: []  # Per request: asset_id, mode, prompt_path, ordered_inputs, status, outputs, model, settings
+  character_images:
+    status: not_required  # not_required, pending_generation, waiting_for_user, ready
+    resume_stage: null
+    pending: []  # id, mode, prompt_path, required_views, original_ref_image_path, style_reference_frames
+  character_approval:
+    status: not_required  # not_required, awaiting_confirmation, revision_requested, approved
+    revision: null
+    presented: []  # Per role: id, source_id, source_frame, final_asset_version, preview_path
+    approved_revision: null
+    confirmation_record: null
+    resume_stage: null
+  character_count: 0  # Count only individually handled characters, excluding background extras
+  characters: []
+  # Per character: id, original_anchor, new_ip_name, new_ip_summary, prop_interaction,
+  # height_anchor, modeling_mode, swap_sheet_path, ref_image_path, model_path as applicable.
+  # Optional reference_review per role: source_frames, purpose, existing_evidence, supplemental_paths, open_questions.
+  # Optional shape_review per role: design_reference, head_reference, head_keep, head_absent, allowed_changes, review.
+  # For image matching: original_ref_image_path, image_mode (reuse/edit/generate),
+  # style_reference_frames, style_review (identity, appearance, observed differences).
