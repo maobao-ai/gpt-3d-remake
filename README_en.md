@@ -9,6 +9,7 @@
 
 ## Features
 
+* **Strict Input Gate (Stylized Non-Photorealistic 3D Only)**: Automatically checks extracted frames before any production work — supports **stylized, non-photorealistic 3D animations** (cartoon, vinyl toy, low-poly, clay, geometric, etc.) and **immediately rejects non-3D videos** (live-action, 2D animation, flat motion graphics, screen recordings) **or realistic/photorealistic videos** (photorealistic CGI, realistic AI video) to prevent wasted runs.
 * **End-to-End 1:1 3D Video Remake (With or Without Characters)**: Automatically probes resolution, FPS, scene cuts, and audio peaks from the reference video, then drives Blender via Blender MCP to recreate cameras, lighting, environments, props, rigging, and keyframed motion. No-character shots and background-only scenes automatically skip character casting.
 * **Dual-Platform Image Generation & 3D Style Matching (Antigravity + Codex / ChatGPT)**:
   * **Antigravity Built-in Image Mode**: Directly invokes Antigravity's built-in `image-generator` (Nano Banana) for both text-to-image (`generate`) and reference-guided 3D material/style conversion or missing-view completion (`edit`), capped at 3 concurrent calls per batch.
