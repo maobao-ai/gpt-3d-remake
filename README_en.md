@@ -18,7 +18,7 @@
   * **Codex / ChatGPT Explicit Model Allowlist**: Supports verified explicit model IDs (`gpt-image-2.6-flare`, `gpt-image-2.6-sunburst`).
   * **Mandatory Prompt Archiving & Clean Fallback**: Archives every full bilingual prompt to `prompts/` with versioning before calling any image tool. If no eligible image capability is available, pauses cleanly and delivers all prompts for manual image generation and seamless resume.
 * **Gated Approvals & Resumable State**: Persists full project state in `video_remake_mapping.yaml` with explicit checkpoints for casting, missing assets, and **final character lineup approval**, supporting partial revisions and mid-pipeline resume.
-* **Code-Backed Multi-Dimensional QA**:
+* **Automated Quantitative QA**:
   * `scripts/extract_av_and_beats.py`: Detects embedded/external/silent audio, extracts lossless WAV, beat peaks, scene-cut frames, and contact sheets.
   * `scripts/split_swap_sheet.py`: Auto-crops side-by-side (`Left = Original | Right = New`) character swap sheets.
   * `scripts/archive_prompt.py`: Versioned UTF-8 prompt archival with write verification.
