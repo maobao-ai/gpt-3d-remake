@@ -58,8 +58,6 @@
 
    - **Antigravity 内置生图模式（`image-generator`）**：当运行环境为 Antigravity 且当前会话明确提供内置 `image-generator` 子代理（可通过 `invoke_subagent(TypeName="image-generator", ...)` 调用，由 Nano Banana 驱动）时启用，同时支持 `generate`（文生图）与 `edit`（结合用户角色图及可选原片代表帧进行质感转换或补绘缺失视图）。调用前仍须完成提示词存档；在任务说明中写清参考图角色顺序（身份依据图 vs. 质感参考帧）、画幅与保存位置，并将产出图保存或复制到项目 `chars/` 目录；批量生图时控制单批不超过 3 个并发调用，并在 `image_prompts` 中记录 `model: "antigravity:image-generator"`。
    - **显式模型 ID 名单（本地或外部生图服务）**：模型 ID 必须与以下任一项完全一致：
-     - `gpt-image-2.5-flare`
-     - `gpt-image-2.5-sunburst`
      - `gpt-image-2.6-flare`
      - `gpt-image-2.6-sunburst`
 

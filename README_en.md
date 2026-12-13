@@ -13,7 +13,7 @@
 * **End-to-End 1:1 3D Video Remake (With or Without Characters)**: Automatically probes resolution, FPS, scene cuts, and audio peaks from the reference video, then drives Blender via Blender MCP to recreate cameras, lighting, environments, props, rigging, and keyframed motion. No-character shots and background-only scenes automatically skip character casting.
 * **Dual-Platform Image Generation & 3D Style Matching (Antigravity + Codex / ChatGPT)**:
   * **Antigravity Built-in Image Mode**: Directly invokes Antigravity's built-in `image-generator` (Nano Banana) for both text-to-image (`generate`) and reference-guided 3D material/style conversion or missing-view completion (`edit`), capped at 3 concurrent calls per batch.
-  * **Codex / ChatGPT Explicit Model Allowlist**: Supports verified explicit model IDs (`gpt-image-2.5-flare`, `gpt-image-2.5-sunburst`, `gpt-image-2.6-flare`, `gpt-image-2.6-sunburst`).
+  * **Codex / ChatGPT Explicit Model Allowlist**: Supports verified explicit model IDs (`gpt-image-2.6-flare`, `gpt-image-2.6-sunburst`).
   * **Mandatory Prompt Archiving & Clean Fallback**: Archives every full bilingual prompt to `prompts/` with versioning before calling any image tool. If no eligible image capability is available, pauses cleanly and delivers all prompts for manual image generation and seamless resume.
 * **Gated Approvals & Resumable State**: Persists full project state in `video_remake_mapping.yaml` with explicit checkpoints for casting, missing assets, and **final character lineup approval**, supporting partial revisions and mid-pipeline resume.
 * **Code-Backed Multi-Dimensional QA**:
@@ -31,7 +31,7 @@
 
 1. **Agent Environment** (either one):
    * [Google Antigravity](https://antigravity.google/) (built-in `image-generator` / Nano Banana for image generation & editing)
-   * OpenAI Codex / ChatGPT (paired with an eligible `gpt-image-2.5/2.6` image tool, or manual prompt-and-resume fallback)
+   * OpenAI Codex / ChatGPT (paired with an eligible `gpt-image-2.6` image tool, or manual prompt-and-resume fallback)
 2. **Blender 4.x / 5.x + Blender MCP**:
    * Local Blender installation with an active Blender MCP server (`get_addon_status`, `get_scene_info`, `execute_blender_code`, `look`, etc.).
    * `blender` CLI accessible if running headless sub-frame geometry checks (`inspect_geometry.py`).

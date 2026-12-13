@@ -13,7 +13,7 @@
 * **全流程 1:1 3D 视频复刻（支持换角与无角色镜头）**：从参考视频自动拆解分辨率、帧率、切镜点与音轨节拍，通过 Blender MCP 逐步重建镜头、灯光、场景、材质、角色绑定与动画；全片无角色或仅有背景群演时自动跳过换角环节直接制作。
 * **双平台生图与质感统一（Antigravity + Codex/ChatGPT）**：
   * **Antigravity 内置生图模式**：直接调用 Antigravity 内置 `image-generator`（Nano Banana），同时支持纯文生图（`generate`）与基于用户角色图 + 原片代表帧的 3D 质感转换/补视角（`edit`），单批并发上限 3 路。
-  * **Codex / ChatGPT 模型名单模式**：支持显式白名单模型（`gpt-image-2.5-flare` / `gpt-image-2.5-sunburst` / `gpt-image-2.6-flare` / `gpt-image-2.6-sunburst`）。
+  * **Codex / ChatGPT 模型名单模式**：支持显式白名单模型（`gpt-image-2.6-flare` / `gpt-image-2.6-sunburst`）。
   * **强制提示词存档与无痛回退**：每次生图/改图前先版本化存档完整中英提示词到 `prompts/`；若环境无合格生图能力，自动暂停并交付全部提示词，等待手工补图后无缝续跑。
 * **严格的门禁与断点续做**：通过 `video_remake_mapping.yaml` 持久化项目状态，在角色分配、缺图补齐与**最终角色定稿确认**节点暂停对齐，支持局部修订与中途恢复。
 * **代码化多维度质检（不止靠肉眼）**：
@@ -31,7 +31,7 @@
 
 1. **Agent 运行环境**（二选一即可）：
    * [Google Antigravity](https://antigravity.google/)（内置 `image-generator` / Nano Banana 生图与改图能力）
-   * OpenAI Codex / ChatGPT（搭配支持 `gpt-image-2.5/2.6` 的生图工具，或使用手动补图回退模式）
+   * OpenAI Codex / ChatGPT（搭配支持 `gpt-image-2.6` 的生图工具，或使用手动补图回退模式）
 2. **Blender 4.x / 5.x + Blender MCP**：
    * 本机安装 Blender，并配置可用的 Blender MCP 服务（提供 `get_addon_status`、`get_scene_info`、`execute_blender_code`、`look` 等工具）。
    * 如需运行亚帧几何检测（`inspect_geometry.py`），确保命令行可直接调用 `blender`。
