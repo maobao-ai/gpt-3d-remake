@@ -133,10 +133,6 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P evals/te
 
 ---
 
-## Related Skills
-
-* [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) — Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition
-
 ## Author
 
 * X (Twitter): [@maobao_ai](https://x.com/maobao_ai)

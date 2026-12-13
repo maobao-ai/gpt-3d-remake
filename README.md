@@ -133,10 +133,6 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P evals/te
 
 ---
 
-## Related Skills
-
-* [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) — 一张静态平面图 → 并行原生 RGBA 拆层 → 60fps 真实 3D 视差短视频
-
 ## Author
 
 * X (Twitter): [@maobao_ai](https://x.com/maobao_ai)
