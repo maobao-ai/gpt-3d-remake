@@ -119,20 +119,6 @@ blender-3d-remake/
 
 ---
 
-## 运行自检测试
-
-```bash
-python -B -m unittest discover -s evals -v
-```
-
-如需运行后台 Blender 几何测试：
-
-```bash
-blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P evals/test_geometry_blender.py
-```
-
----
-
 ## Author
 
 * X (Twitter): [@maobao_ai](https://x.com/maobao_ai)

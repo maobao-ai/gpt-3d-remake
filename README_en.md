@@ -119,20 +119,6 @@ blender-3d-remake/
 
 ---
 
-## Running Tests
-
-```bash
-python -B -m unittest discover -s evals -v
-```
-
-Optional headless Blender geometry test:
-
-```bash
-blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P evals/test_geometry_blender.py
-```
-
----
-
 ## Author
 
 * X (Twitter): [@maobao_ai](https://x.com/maobao_ai)
