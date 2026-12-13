@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+> 𝕏 **Follow [@maobao_ai](https://x.com/maobao_ai) on X** for more controllable AI visual skills.
+
 > **Reference 3D Video → Audio/Beat Analysis → Character IP Swap & 3D Material Matching → Blender MCP 1:1 Rebuild → Quantitative Geometry & Delivery QA**  
 > Agent Skill for 1:1 3D video remake & character swap via Blender MCP — supports **Antigravity (Nano Banana)** & **Codex / ChatGPT**.
 >

@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README_en.md)
 
+> 𝕏 **Follow [@maobao_ai](https://x.com/maobao_ai) on X** for more controllable AI visual skills（关注 X 获取更多可控 AI 视觉开源 Skill）
+
 > **参考视频 → 音画节拍拆解 → 角色 IP 替换与质感统一 → Blender MCP 1:1 场景/动作复刻 → 几何与成片量化验收**  
 > Agent Skill for 1:1 3D video remake & character swap via Blender MCP — supports **Antigravity (Nano Banana)** & **Codex / ChatGPT**.
 >
