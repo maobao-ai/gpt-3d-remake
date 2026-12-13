@@ -123,9 +123,10 @@ blender-3d-remake/
 
 ## Copyright & Takedown Notice
 
-- **Original Demo Assets & Non-Commercial Scope**: All character concepts, Blender 3D meshes, rigs, and rendered preview images shown in this repository are independently created original assets for non-commercial open-source technical demonstration and educational research. No third-party videos, screenshots, or audio tracks are hosted or redistributed in this repository.
+- **Non-Commercial Technical Demo**: This repository and its documentation showcase are provided solely for non-commercial open-source technical demonstration and educational research. No third-party source videos or audio tracks are hosted or redistributed in this repository.
+- **Reference Attribution**: The workflow showcase poster includes a single static reference thumbnail solely to illustrate the input stage; all rights to the original reference work belong to **[@nobodysausage](https://www.youtube.com/@nobodysausage)**. All replacement characters, Blender 3D meshes, rigs, and rendered outputs shown are independently rebuilt original demo assets.
 - **User Responsibility**: Users of this skill are solely responsible for ensuring they hold the necessary rights or legal permissions for any reference videos, images, or audio tracks they process. Do not use this tool for unauthorized commercial copying or intellectual property infringement.
-- **Contact & 24-Hour Removal Commitment**: If you are a rights holder and believe any material in this repository infringes your rights or should be removed, please open a [GitHub Issue](https://github.com/maobao-ai/blender-3d-remake/issues) or reach out via X at [@maobao_ai](https://x.com/maobao_ai). Upon receiving a valid request, we commit to removing the relevant material within **24 hours**.
+- **Contact & 24-Hour Removal Commitment**: If you are a rights holder and believe any demonstration material in this repository infringes your rights or should be removed, please open a [GitHub Issue](https://github.com/maobao-ai/blender-3d-remake/issues) or reach out via X at [@maobao_ai](https://x.com/maobao_ai). Upon receiving a valid request, we commit to removing the relevant material within **24 hours**.
 
 ---
 

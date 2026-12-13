@@ -123,9 +123,10 @@ blender-3d-remake/
 
 ## 版权与免责声明 / Copyright & Takedown Notice
 
-- **原创演示与非商业声明**：本仓库文档中的角色设定图、Blender 3D 模型、绑定与渲染预览图均为独立创建的原创技术演示素材，仅用于开源 3D 工作流的非商业展示与研究，不包含、也不分发任何第三方视频或音频文件。
+- **非商业技术演示**：本仓库及文档中的效果预览仅用于开源 3D 工作流的非商业技术演示与研究（Non-commercial open-source technical demonstration），不包含、也不分发任何第三方原始视频或音频文件。
+- **参考出处标注**：演示海报中仅引用了一张静态参考首帧缩略图作为工作流输入示意，其原作品归属原权利人 **[@nobodysausage](https://www.youtube.com/@nobodysausage)**；复刻示例中的新角色造型、Blender 3D 模型、骨骼绑定与渲染画面均为独立重建的原创演示素材。
 - **使用者合规责任**：使用本 Skill 处理任何参考视频、图片或音频素材时，请自行确保已获得合法授权或符合适用法律下的合理使用范围，禁止将本工具用于侵犯第三方知识产权或未经授权的商业搬运。
-- **联系与快速移除**：如权利人认为本仓库中的任何内容涉及侵权或希望撤下，请通过 [GitHub Issues](https://github.com/maobao-ai/blender-3d-remake/issues) 或 X 私信 [@maobao_ai](https://x.com/maobao_ai) 联系，我们承诺在收到有效通知后的 **24 小时内**移除相关内容。
+- **联系与快速移除**：如权利人认为本仓库中的任何演示素材涉及侵权或希望撤下，请通过 [GitHub Issues](https://github.com/maobao-ai/blender-3d-remake/issues) 或 X 私信 [@maobao_ai](https://x.com/maobao_ai) 联系，我们承诺在收到有效通知后的 **24 小时内**移除相关内容。
 
 ---
 
