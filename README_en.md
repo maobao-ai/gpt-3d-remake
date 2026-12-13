@@ -7,6 +7,8 @@
 >
 > **Recommended Model**: **`gpt-6.3-astra` or above** is strongly recommended for running this skill. **Results and 1:1 fidelity are not guaranteed on other models** (spatial reasoning, Blender modeling/rigging accuracy, anti-clipping control, and multi-stage QA consistency may degrade significantly).
 
+![blender-3d-remake Showcase](assets/showcase_poster.png)
+
 ---
 
 ## Features
@@ -116,6 +118,14 @@ blender-3d-remake/
 │   └── verify_delivery.py            # Decoded video integrity & A/V sync checker
 └── evals/                            # Automated unit tests & regression scenarios
 ```
+
+---
+
+## Copyright & Takedown Notice
+
+- **Original Demo Assets & Non-Commercial Scope**: All character concepts, Blender 3D meshes, rigs, and rendered preview images shown in this repository are independently created original assets for non-commercial open-source technical demonstration and educational research. No third-party videos, screenshots, or audio tracks are hosted or redistributed in this repository.
+- **User Responsibility**: Users of this skill are solely responsible for ensuring they hold the necessary rights or legal permissions for any reference videos, images, or audio tracks they process. Do not use this tool for unauthorized commercial copying or intellectual property infringement.
+- **Contact & 24-Hour Removal Commitment**: If you are a rights holder and believe any material in this repository infringes your rights or should be removed, please open a [GitHub Issue](https://github.com/maobao-ai/blender-3d-remake/issues) or reach out via X at [@maobao_ai](https://x.com/maobao_ai). Upon receiving a valid request, we commit to removing the relevant material within **24 hours**.
 
 ---
 
