@@ -5,7 +5,7 @@
 > **Reference 3D Video → Audio/Beat Analysis → Character IP Swap & 3D Material Matching → Blender MCP 1:1 Rebuild → Quantitative Geometry & Delivery QA**  
 > Agent Skill for 1:1 3D video remake & character swap via Blender MCP — supports **Antigravity (Nano Banana)** & **Codex / ChatGPT**.
 >
-> **Recommended Model**: **`chatgpt-6.3-astra` or above** is strongly recommended for running this skill. **Results and 1:1 fidelity are not guaranteed on other models** (spatial reasoning, Blender modeling/rigging accuracy, anti-clipping control, and multi-stage QA consistency may degrade significantly).
+> **Recommended Model**: **`gpt-6.3-astra` or above** is strongly recommended for running this skill. **Results and 1:1 fidelity are not guaranteed on other models** (spatial reasoning, Blender modeling/rigging accuracy, anti-clipping control, and multi-stage QA consistency may degrade significantly).
 
 ---
 
@@ -31,7 +31,7 @@
 
 ## Requirements
 
-1. **Recommended Agent Model**: **`chatgpt-6.3-astra` or above** (results and 1:1 accuracy are not guaranteed on other models).
+1. **Recommended Agent Model**: **`gpt-6.3-astra` or above** (results and 1:1 accuracy are not guaranteed on other models).
 2. **Agent Environment** (either one):
    * [Google Antigravity](https://antigravity.google/) (built-in `image-generator` / Nano Banana for image generation & editing)
    * OpenAI Codex / ChatGPT (paired with an eligible `gpt-image-2.6` image tool, or manual prompt-and-resume fallback)
