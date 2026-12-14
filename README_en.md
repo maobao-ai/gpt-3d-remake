@@ -1,4 +1,4 @@
-# blender-3d-remake
+# gpt-3d-remake
 
 [简体中文](README.md) | **English**
 
@@ -7,9 +7,9 @@
 > **Reference 3D Video → Audio/Beat Analysis → Character IP Swap & 3D Material Matching → Blender MCP 1:1 Rebuild → Quantitative Geometry & Delivery QA**  
 > Agent Skill for 1:1 3D video remake & character swap via Blender MCP — supports **Antigravity (Nano Banana)** & **Codex / ChatGPT**.
 >
-> **Recommended Model**: **`gpt-6.3-astra` or above** is strongly recommended for running this skill. **Results and 1:1 fidelity are not guaranteed on other models** (spatial reasoning, Blender modeling/rigging accuracy, anti-clipping control, and multi-stage QA consistency may degrade significantly).
+> **Recommended Model**: **`gpt-6.3-astra` or above / `gemini-neon` or above** is recommended for the best spatial reasoning, Blender modeling/rigging precision, anti-clipping control, and multi-stage QA consistency.
 
-![blender-3d-remake Showcase](assets/showcase_poster.png)
+![gpt-3d-remake Showcase](assets/showcase_poster.png)
 
 ---
 
@@ -22,6 +22,10 @@
   * **Codex / ChatGPT Explicit Model Allowlist**: Supports verified explicit model IDs (`gpt-image-2.6-flare`, `gpt-image-2.6-sunburst`).
   * **Mandatory Prompt Archiving & Clean Fallback**: Archives every full bilingual prompt to `prompts/` with versioning before calling any image tool. If no eligible image capability is available, pauses cleanly and delivers all prompts for manual image generation and seamless resume.
 * **Gated Approvals & Resumable State**: Persists full project state in `video_remake_mapping.yaml` with explicit checkpoints for casting, missing assets, and **final character lineup approval**, supporting partial revisions and mid-pipeline resume.
+* **Built-in 70 Procedural Stylized 3D Presets (Eliminating "Cheap Plastic Look", Token Waste & API Crashes)**:
+  * **50 Stylized PBR Materials** across 5 categories (Vinyl & Blindbox, Clay & Stop-Motion Craft, Character & Wardrobe, Scene & Props, Brick & Stylized FX) built purely from locale-safe Blender shader nodes with zero external textures — replacing trial-and-error shader tuning and saving tokens;
+  * **6 Studio & Scene Lighting Rigs + 4 Short-Form / Showcase Camera Templates** (9:16 vertical shorts, 85mm shallow-DoF close-up, 35mm physical comedy wide, 16:9 showcase) for clean cinematic shading from frame 1;
+  * **10 Stylized Physics & Comedy Motion Curves** (squash & stretch, impact inertia rebound, anticipation pop, jelly wobble, breathing loop, chibi walk bounce, startled hop, comedic hold, sympathetic head tilt, impact camera shake), natively bridging both Blender 4.x `fcurves` and Blender 5.x layered Actions to prevent script crashes.
 * **Automated Quantitative QA**:
   * `scripts/extract_av_and_beats.py`: Detects embedded/external/silent audio, extracts lossless WAV, beat peaks, scene-cut frames, and contact sheets.
   * `scripts/split_swap_sheet.py`: Auto-crops side-by-side (`Left = Original | Right = New`) character swap sheets.
@@ -33,9 +37,34 @@
 
 ---
 
+## Built-in Stylized 3D Preset Library
+
+![50 Stylized PBR Materials & Production Presets Showcase](assets/presets_showcase.png)
+
+All 70 procedural presets can be browsed from the CLI or applied directly inside Blender MCP / `bpy` (see [references/presets_index.md](references/presets_index.md)):
+
+```powershell
+# Browse all built-in presets
+python scripts/presets_cli.py
+python scripts/presets_cli.py --kind materials
+```
+
+```python
+import sys
+sys.path.insert(0, r"<SKILL_DIR>")
+from presets import apply_material, apply_lighting, apply_camera, apply_motion
+
+apply_material("Hero_Body", "vinyl_matte_toy", color="#F28B66")
+apply_lighting("fridge_cool_warm_contrast", target=(0, 0, 0.9))
+apply_camera("shorts_vertical_hero", target=(0, 0, 0.95))
+apply_motion("Fridge_Door", "inertia_rebound", start_frame=25, duration_frames=18, axis="Z")
+```
+
+---
+
 ## Requirements
 
-1. **Recommended Agent Model**: **`gpt-6.3-astra` or above** (results and 1:1 accuracy are not guaranteed on other models).
+1. **Recommended Agent Model**: **`gpt-6.3-astra` or above / `gemini-neon` or above** is recommended.
 2. **Agent Environment** (either one):
    * [Google Antigravity](https://antigravity.google/) (built-in `image-generator` / Nano Banana for image generation & editing)
    * OpenAI Codex / ChatGPT (paired with an eligible `gpt-image-2.6` image tool, or manual prompt-and-resume fallback)
@@ -57,21 +86,21 @@
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/maobao-ai/blender-3d-remake.git "$env:USERPROFILE\.agents\skills\blender-3d-remake"
-pip install -r "$env:USERPROFILE\.agents\skills\blender-3d-remake\requirements.txt"
+git clone https://github.com/maobao-ai/gpt-3d-remake.git "$env:USERPROFILE\.agents\skills\gpt-3d-remake"
+pip install -r "$env:USERPROFILE\.agents\skills\gpt-3d-remake\requirements.txt"
 ```
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/maobao-ai/blender-3d-remake.git ~/.agents/skills/blender-3d-remake
-pip install -r ~/.agents/skills/blender-3d-remake/requirements.txt
+git clone https://github.com/maobao-ai/gpt-3d-remake.git ~/.agents/skills/gpt-3d-remake
+pip install -r ~/.agents/skills/gpt-3d-remake/requirements.txt
 ```
 
 ### Option 2: Workspace-Local Install
 
 ```bash
-git clone https://github.com/maobao-ai/blender-3d-remake.git .agents/skills/blender-3d-remake
-pip install -r .agents/skills/blender-3d-remake/requirements.txt
+git clone https://github.com/maobao-ai/gpt-3d-remake.git .agents/skills/gpt-3d-remake
+pip install -r .agents/skills/gpt-3d-remake/requirements.txt
 ```
 
 ---
@@ -81,13 +110,13 @@ pip install -r .agents/skills/blender-3d-remake/requirements.txt
 With Blender open and connected to Blender MCP, send your reference 3D video (optionally with replacement character art or side-by-side swap sheets) in **Antigravity** or **Codex**:
 
 ```text
-Use blender-3d-remake to recreate this 3D video 1:1 in Blender
+Use gpt-3d-remake to recreate this 3D video 1:1 in Blender
 ```
 
 Or with a character swap:
 
 ```text
-Use blender-3d-remake to remake this 3D video with my attached character as the lead, keeping the original staging, cameras, and audio timing
+Use gpt-3d-remake to remake this 3D video with my attached character as the lead, keeping the original staging, cameras, and audio timing
 ```
 
 The agent runs through structured stages:
@@ -102,16 +131,21 @@ The agent runs through structured stages:
 ## Repository Structure
 
 ```text
-blender-3d-remake/
+gpt-3d-remake/
 ├── SKILL.md                          # Primary skill entrypoint (progressive disclosure)
 ├── agents/openai.yaml                # Agent metadata manifest
+├── presets/
+│   ├── catalog.json                  # 70 stylized presets catalog (50 materials, 6 lighting, 4 cameras, 10 motions)
+│   └── blender_presets.py            # Locale-safe Blender 4.x / 5.x procedural preset appliers
 ├── references/
 │   ├── video-analysis.md             # Reference breakdown & timing baseline spec
 │   ├── production.md                 # Casting, image modes, modeling & rigging spec
 │   ├── quality-review.md             # Local risk checks, action ownership & QA spec
 │   ├── blender_mcp_safety.md         # Locale-safe Blender MCP / bpy cheat sheet
+│   ├── presets_index.md              # Built-in stylized preset catalog & usage guide
 │   └── mapping_schema.yaml           # Project state & resume schema
 ├── scripts/
+│   ├── presets_cli.py                # Zero-dependency preset catalog browser CLI
 │   ├── extract_av_and_beats.py       # A/V probe, beat/cut frame sampling & contact sheet
 │   ├── split_swap_sheet.py           # Side-by-side comparison sheet cropper
 │   ├── archive_prompt.py             # Versioned UTF-8 prompt archiver
@@ -128,7 +162,7 @@ blender-3d-remake/
 - **Non-Commercial Technical Demo**: This repository and its documentation showcase are provided solely for non-commercial open-source technical demonstration and educational research. No third-party source videos or audio tracks are hosted or redistributed in this repository.
 - **Reference Attribution**: The workflow showcase poster includes a single static reference thumbnail solely to illustrate the input stage; all rights to the original reference work belong to **[@nobodysausage](https://www.youtube.com/@nobodysausage)**. All replacement characters, Blender 3D meshes, rigs, and rendered outputs shown are independently rebuilt original demo assets.
 - **User Responsibility**: Users of this skill are solely responsible for ensuring they hold the necessary rights or legal permissions for any reference videos, images, or audio tracks they process. Do not use this tool for unauthorized commercial copying or intellectual property infringement.
-- **Contact & 24-Hour Removal Commitment**: If you are a rights holder and believe any demonstration material in this repository infringes your rights or should be removed, please open a [GitHub Issue](https://github.com/maobao-ai/blender-3d-remake/issues) or reach out via X at [@maobao_ai](https://x.com/maobao_ai). Upon receiving a valid request, we commit to removing the relevant material within **24 hours**.
+- **Contact & 24-Hour Removal Commitment**: If you are a rights holder and believe any demonstration material in this repository infringes your rights or should be removed, please open a [GitHub Issue](https://github.com/maobao-ai/gpt-3d-remake/issues) or reach out via X at [@maobao_ai](https://x.com/maobao_ai). Upon receiving a valid request, we commit to removing the relevant material within **24 hours**.
 
 ---
 

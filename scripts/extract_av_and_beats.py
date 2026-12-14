@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Stage 0 Automatic Audio Detection, Analysis & Intelligent Frame Sampler
-for blender-3d-remake.
+for gpt-3d-remake.
 
 Uses local ffprobe/ffmpeg. An explicit companion track starts at video time zero.
 Otherwise preserve the embedded track timing relative to the first video frame.

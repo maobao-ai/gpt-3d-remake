@@ -1,12 +1,12 @@
 ---
-name: blender-3d-remake
+name: gpt-3d-remake
 description: >-
-  Use for Blender MCP 3D video remakes, character swaps and revisions to existing remakes. 用于风格化非写实 3D 视频复刻，按参考视频还原场景、镜头和动作，支持换角色及无角色镜头；非 3D 或写实视频直接拒绝。单纯视频拆解无需启动制作。
+  Use for Blender MCP 3D video remakes, character swaps and revisions to existing remakes (recommended: gpt-6.3-astra+ / gemini-neon+). 用于风格化非写实 3D 视频复刻，按参考视频还原场景、镜头和动作，支持换角色及无角色镜头；非 3D 或写实视频直接拒绝。单纯视频拆解无需启动制作。推荐使用 gpt-6.3-astra 及以上 / gemini-neon 及以上模型。
 ---
 
-# Blender 3D Remake
+# GPT 3D Remake
 
-> 推荐使用模型：`gpt-6.3-astra` 及以上；其他模型不保证 1:1 复刻效果与稳定性。
+> 推荐使用模型：`gpt-6.3-astra` 及以上 / `gemini-neon` 及以上，以获得最佳的空间理解、建模绑定与复刻稳定性。
 
 以本次提供的素材为依据。先确定用户希望改变什么、哪些表现要保持，以及从哪个视角能验证。区分直接可见或可听的事实、对成因的推断和为制作选用的实现方式。原片的风格化表现、夸张、节奏和留白都属于参考信息。
 
@@ -61,7 +61,7 @@ description: >-
 ## 按任务选择入口
 
 - **新项目或更换原片**。先读 [原片分析](references/video-analysis.md)，按内容拆解吸引力、空间、动作和时序。内嵌或另发的配套音频均视为已同步，保持原速、起点和留白。按 [验收清单](references/quality-review.md#原片记录) 固定原片观察和容差，再进入制作。
-- **替换、建模与动画控制**。按需读 [主体、场景和控制](references/production.md)。动 Blender 前读 [操作规范](references/blender_mcp_safety.md)。允许随参考内容改变实现方式和检查重点。
+- **替换、建模与动画控制**。按需读 [主体、场景和控制](references/production.md)。动 Blender 前读 [操作规范](references/blender_mcp_safety.md)。材质、布光、机位与卡通动画曲线优先按 [内置预设库](references/presets_index.md) 一键起手再微调——避免从零手写底层 Shader 节点、盲调灯光与硬写 4.x/5.x 易翻车的 F-Curve 代码，减少反复返工与 token 消耗、消除“廉价塑料感”。允许随参考内容改变实现方式和检查重点。
 - **局部修订**。先核对现有工程、原片、受影响的帧段和上下游依赖。沿用经过验证且未变化的部分。以前的基准缺项时从原片补齐并版本化，保留历史。只交付局部修改时明确验证范围。
 - **试片、整片与交付**。读 [质量复核](references/quality-review.md)。按代表帧、试片、风险片段、全片预览和解码成片逐步验证。先分别观察原片和成片，再比较差异。复查原片中有没有清单未列出的关键线索。失败、证据不足、未检查和通过分别记录。
 

@@ -1,4 +1,4 @@
-# blender-3d-remake
+# gpt-3d-remake
 
 **简体中文** | [English](README_en.md)
 
@@ -7,9 +7,9 @@
 > **参考视频 → 音画节拍拆解 → 角色 IP 替换与质感统一 → Blender MCP 1:1 场景/动作复刻 → 几何与成片量化验收**  
 > Agent Skill for 1:1 3D video remake & character swap via Blender MCP — supports **Antigravity (Nano Banana)** & **Codex / ChatGPT**.
 >
-> **推荐主模型**：强烈推荐使用 **`gpt-6.3-astra` 及以上**模型运行本 Skill；**其他模型效果不保证**（如空间理解、Blender 建模/绑定精度、防穿模控制与多轮质检稳定性均可能明显下降）。
+> **推荐主模型**：推荐使用 **`gpt-6.3-astra` 及以上 / `gemini-neon` 及以上**模型运行本 Skill，以获得最佳的空间理解、Blender 建模/绑定精度、防穿模控制与多轮质检稳定性。
 
-![blender-3d-remake 工作流效果预览](assets/showcase_poster.png)
+![gpt-3d-remake 工作流效果预览](assets/showcase_poster.png)
 
 ---
 
@@ -22,6 +22,10 @@
   * **Codex / ChatGPT 模型名单模式**：支持显式白名单模型（`gpt-image-2.6-flare` / `gpt-image-2.6-sunburst`）。
   * **提示词强制存档与手动回退**：每次生图或改图前先将完整中英提示词按版本存档至 `prompts/`；若当前环境无可用生图能力，则自动暂停并交付全部提示词，待手动补图后无缝恢复。
 * **阶段确认与断点续做**：通过 `video_remake_mapping.yaml` 持久化项目状态，在角色分配、缺图补齐与**最终角色定稿确认**节点暂停核对，支持局部修订与中断恢复。
+* **内置 70 套程序化风格化 3D 预设库（直击“最容易翻车、最费 token、最容易出廉价感”三大痛点）**：
+  * **50 套风格化 PBR 材质**（潮玩盲盒、黏土手作、卡通角色与服饰、高频场景道具、积木与奇幻特效），100% Blender 原生程序化节点构建，零外部贴图依赖，一行代码消除“廉价塑料感”并大幅减少反复调材质的 token 消耗；
+  * **6 套电影与棚拍布光模板 + 4 套短视频/展示机位模板**（9:16 竖屏、85mm 表情浅景深、35mm 喜剧全景、16:9 展示），一步建立不发脏、不过曝的电影光影基准；
+  * **10 套卡通物理与喜剧动画曲线**（挤压拉伸、碰撞惯性回弹、预备弹起、果冻余震、呼吸循环、Q版小碎步、受惊弹起、喜剧顿帧、委屈歪头、碰撞震屏），原生兼容 Blender 4.x 与 5.x 分层 Action API，彻底规避 AI 裸写 `action.fcurves` 翻车。
 * **自动化数值质检**：
   * `scripts/extract_av_and_beats.py`：自动检测有声/静音轨道、峰值帧与切镜点采样，生成接触表与分析报告。
   * `scripts/split_swap_sheet.py`：自动等分裁剪「左原右新」单角色对比图。
@@ -33,9 +37,34 @@
 
 ---
 
+## 内置风格化 3D 预设库一览
+
+![内置 50 套风格化 PBR 材质与工程预设一览](assets/presets_showcase.png)
+
+除复刻流程自动调用外，也可通过命令行或 Blender Python 直接检索与套用全部 70 套预设（详见 [references/presets_index.md](references/presets_index.md)）：
+
+```powershell
+# 浏览全部内置预设
+python scripts/presets_cli.py
+python scripts/presets_cli.py --kind materials
+```
+
+```python
+import sys
+sys.path.insert(0, r"<SKILL_DIR>")
+from presets import apply_material, apply_lighting, apply_camera, apply_motion
+
+apply_material("Hero_Body", "vinyl_matte_toy", color="#F28B66")
+apply_lighting("fridge_cool_warm_contrast", target=(0, 0, 0.9))
+apply_camera("shorts_vertical_hero", target=(0, 0, 0.95))
+apply_motion("Fridge_Door", "inertia_rebound", start_frame=25, duration_frames=18, axis="Z")
+```
+
+---
+
 ## 环境要求
 
-1. **推荐主模型**：**`gpt-6.3-astra` 及以上**（其他模型不保证 1:1 复刻精度、绑定质量与稳定性）。
+1. **推荐主模型**：推荐使用 **`gpt-6.3-astra` 及以上 / `gemini-neon` 及以上**。
 2. **Agent 运行环境**（二选一即可）：
    * [Google Antigravity](https://antigravity.google/)（内置 `image-generator` / Nano Banana 生图与改图能力）
    * OpenAI Codex / ChatGPT（搭配支持 `gpt-image-2.6` 的生图工具，或使用手动补图回退模式）
@@ -57,21 +86,21 @@
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/maobao-ai/blender-3d-remake.git "$env:USERPROFILE\.agents\skills\blender-3d-remake"
-pip install -r "$env:USERPROFILE\.agents\skills\blender-3d-remake\requirements.txt"
+git clone https://github.com/maobao-ai/gpt-3d-remake.git "$env:USERPROFILE\.agents\skills\gpt-3d-remake"
+pip install -r "$env:USERPROFILE\.agents\skills\gpt-3d-remake\requirements.txt"
 ```
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/maobao-ai/blender-3d-remake.git ~/.agents/skills/blender-3d-remake
-pip install -r ~/.agents/skills/blender-3d-remake/requirements.txt
+git clone https://github.com/maobao-ai/gpt-3d-remake.git ~/.agents/skills/gpt-3d-remake
+pip install -r ~/.agents/skills/gpt-3d-remake/requirements.txt
 ```
 
 ### 方式 2：单项目工作区安装
 
 ```bash
-git clone https://github.com/maobao-ai/blender-3d-remake.git .agents/skills/blender-3d-remake
-pip install -r .agents/skills/blender-3d-remake/requirements.txt
+git clone https://github.com/maobao-ai/gpt-3d-remake.git .agents/skills/gpt-3d-remake
+pip install -r .agents/skills/gpt-3d-remake/requirements.txt
 ```
 
 ---
@@ -81,13 +110,13 @@ pip install -r .agents/skills/blender-3d-remake/requirements.txt
 启动 Blender 并连接 Blender MCP 后，在 **Antigravity** 或 **Codex** 中发送参考视频（可选附带新角色图或「左原右新」对比图）：
 
 ```text
-用 blender-3d-remake 帮我 1:1 复刻这个 3D 视频
+用 gpt-3d-remake 帮我 1:1 复刻这个 3D 视频
 ```
 
 或带角色替换：
 
 ```text
-用 blender-3d-remake 复刻这个 3D 视频，把主角换成我发的这张角色图，保持原片场景、镜头和音频节奏
+用 gpt-3d-remake 复刻这个 3D 视频，把主角换成我发的这张角色图，保持原片场景、镜头和音频节奏
 ```
 
 Agent 会按阶段推进：
@@ -102,16 +131,21 @@ Agent 会按阶段推进：
 ## 目录结构
 
 ```text
-blender-3d-remake/
+gpt-3d-remake/
 ├── SKILL.md                          # Skill 主入口（渐进式披露）
 ├── agents/openai.yaml                # Agent 元数据配置
+├── presets/
+│   ├── catalog.json                  # 70 套风格化预设数据清单（50 材质 + 6 布光 + 4 机位 + 10 动画曲线）
+│   └── blender_presets.py            # 跨语言 Blender 4.x / 5.x 程序化预设调用库
 ├── references/
 │   ├── video-analysis.md             # 原片拆解与时序基线规范
 │   ├── production.md                 # 角色分配、生图模式、建模与控制规范
 │   ├── quality-review.md             # 局部重点检查、动作归属与验收规范
 │   ├── blender_mcp_safety.md         # 跨语言 Blender MCP / bpy 安全速查
+│   ├── presets_index.md              # 内置风格化预设库速查手册
 │   └── mapping_schema.yaml           # 项目映射与断点续做数据结构
 ├── scripts/
+│   ├── presets_cli.py                # 零依赖内置预设库浏览与查询 CLI
 │   ├── extract_av_and_beats.py       # 音视频探测、峰值/切镜抽帧与接触表
 │   ├── split_swap_sheet.py           # 「左原右新」对比图自动裁剪
 │   ├── archive_prompt.py             # 生图提示词版本化存档
@@ -128,7 +162,7 @@ blender-3d-remake/
 - **非商业技术演示**：本仓库及文档中的效果预览仅用于开源 3D 工作流的非商业技术演示与研究（Non-commercial open-source technical demonstration），不包含、也不分发任何第三方原始视频或音频文件。
 - **参考出处标注**：演示海报中仅引用了一张静态参考首帧缩略图作为工作流输入示意，其原作品归属原权利人 **[@nobodysausage](https://www.youtube.com/@nobodysausage)**；复刻示例中的新角色造型、Blender 3D 模型、骨骼绑定与渲染画面均为独立重建的原创演示素材。
 - **使用者合规责任**：使用本 Skill 处理任何参考视频、图片或音频素材时，请自行确保已获得合法授权或符合适用法律下的合理使用范围，禁止将本工具用于侵犯第三方知识产权或未经授权的商业搬运。
-- **联系与快速移除**：如权利人认为本仓库中的任何演示素材涉及侵权或希望撤下，请通过 [GitHub Issues](https://github.com/maobao-ai/blender-3d-remake/issues) 或 X 私信 [@maobao_ai](https://x.com/maobao_ai) 联系，我们承诺在收到有效通知后的 **24 小时内**移除相关内容。
+- **联系与快速移除**：如权利人认为本仓库中的任何演示素材涉及侵权或希望撤下，请通过 [GitHub Issues](https://github.com/maobao-ai/gpt-3d-remake/issues) 或 X 私信 [@maobao_ai](https://x.com/maobao_ai) 联系，我们承诺在收到有效通知后的 **24 小时内**移除相关内容。
 
 ---
 

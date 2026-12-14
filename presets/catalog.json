@@ -1,0 +1,1032 @@
+{
+  "version": "1.1.0",
+  "materials": [
+    {
+      "id": "vinyl_matte_toy",
+      "name_zh": "哑光软胶潮玩",
+      "name_en": "Matte Vinyl Toy",
+      "category": "vinyl_blindbox",
+      "description": "Soft matte designer vinyl with subtle subsurface glow and micro-satin finish.",
+      "default_color": "#F28B66",
+      "bsdf": {
+        "Roughness": 0.42,
+        "Specular IOR Level": 0.48,
+        "Subsurface Weight": 0.14,
+        "Subsurface Scale": 0.018,
+        "Subsurface Radius": [1.0, 0.45, 0.28],
+        "Coat Weight": 0.08,
+        "Coat Roughness": 0.35
+      },
+      "bump": {"scale": 220.0, "detail": 4.0, "strength": 0.018}
+    },
+    {
+      "id": "vinyl_satin_pastel",
+      "name_zh": "柔雾马卡龙软胶",
+      "name_en": "Satin Pastel Vinyl",
+      "category": "vinyl_blindbox",
+      "description": "Smooth pastel blindbox vinyl with soft broad highlight and gentle warm scatter.",
+      "default_color": "#9FE0D2",
+      "bsdf": {
+        "Roughness": 0.32,
+        "Specular IOR Level": 0.52,
+        "Subsurface Weight": 0.16,
+        "Subsurface Scale": 0.016,
+        "Coat Weight": 0.22,
+        "Coat Roughness": 0.24
+      }
+    },
+    {
+      "id": "flocked_plush_velvet",
+      "name_zh": "植绒毛绒公仔",
+      "name_en": "Flocked Plush Velvet",
+      "category": "vinyl_blindbox",
+      "description": "Soft velvety flocked coating with bright grazing rim fuzz and fine plush fiber micro-bump.",
+      "default_color": "#D9A472",
+      "bsdf": {
+        "Roughness": 0.9,
+        "Specular IOR Level": 0.14,
+        "Subsurface Weight": 0.08,
+        "Subsurface Scale": 0.012,
+        "Sheen Weight": 1.0,
+        "Sheen Roughness": 0.36
+      },
+      "velvet_rim": {"blend": 0.42, "lift": 1.48},
+      "bump": {"scale": 240.0, "detail": 10.0, "strength": 0.28, "distance": 0.028}
+    },
+    {
+      "id": "jelly_gummy_resin",
+      "name_zh": "半透果冻树脂",
+      "name_en": "Translucent Jelly Resin",
+      "category": "vinyl_blindbox",
+      "description": "Juicy translucent gummy resin with high transmission, candy subsurface scattering, and glossy coat.",
+      "default_color": "#FF6B9D",
+      "bsdf": {
+        "Roughness": 0.14,
+        "IOR": 1.46,
+        "Transmission Weight": 0.68,
+        "Subsurface Weight": 0.32,
+        "Subsurface Scale": 0.045,
+        "Subsurface Radius": [1.0, 0.35, 0.55],
+        "Coat Weight": 0.85,
+        "Coat Roughness": 0.04
+      }
+    },
+    {
+      "id": "frosted_acrylic_toy",
+      "name_zh": "磨砂半透亚克力",
+      "name_en": "Frosted Translucent Acrylic",
+      "category": "vinyl_blindbox",
+      "description": "Cloudy sandblasted acrylic resin for trendy blindbox shells and futuristic props.",
+      "default_color": "#9CE5FF",
+      "bsdf": {
+        "Roughness": 0.34,
+        "IOR": 1.49,
+        "Transmission Weight": 0.78,
+        "Subsurface Weight": 0.12,
+        "Subsurface Scale": 0.025,
+        "Specular IOR Level": 0.55
+      },
+      "bump": {"scale": 340.0, "detail": 5.0, "strength": 0.022}
+    },
+    {
+      "id": "pearlescent_candy_coat",
+      "name_zh": "珠光糖果涂装",
+      "name_en": "Pearlescent Candy Coat",
+      "category": "vinyl_blindbox",
+      "description": "Iridescent pearl toy paint with pastel blue-to-pink grazing shimmer and crisp clearcoat.",
+      "default_color": "#9CC8FF",
+      "bsdf": {
+        "Metallic": 0.32,
+        "Roughness": 0.2,
+        "Specular IOR Level": 0.65,
+        "Coat Weight": 0.95,
+        "Coat Roughness": 0.05,
+        "Thin Film Thickness": 460.0,
+        "Thin Film IOR": 1.45
+      },
+      "iridescent": {
+        "blend": 0.42,
+        "stops": [[0.0, "#9CC8FF"], [0.52, "#DFB8FF"], [0.92, "#FFB8D9"]]
+      }
+    },
+    {
+      "id": "ceramic_glaze_toy",
+      "name_zh": "釉面陶瓷潮玩",
+      "name_en": "Glazed Ceramic Figurine",
+      "category": "vinyl_blindbox",
+      "description": "Warm porcelain base under a thick glossy ceramic glaze.",
+      "default_color": "#F5EFE6",
+      "bsdf": {
+        "Roughness": 0.16,
+        "Specular IOR Level": 0.58,
+        "Subsurface Weight": 0.12,
+        "Subsurface Scale": 0.015,
+        "Coat Weight": 1.0,
+        "Coat Roughness": 0.035,
+        "Coat IOR": 1.54
+      },
+      "bump": {"scale": 45.0, "detail": 2.0, "strength": 0.012}
+    },
+    {
+      "id": "electroplated_chrome_toy",
+      "name_zh": "电镀潮玩金属",
+      "name_en": "Electroplated Chrome Toy",
+      "category": "vinyl_blindbox",
+      "description": "Bright stylized chrome coating for collectible robot figurines and metallic accents.",
+      "default_color": "#EDF2F7",
+      "bsdf": {
+        "Metallic": 0.98,
+        "Roughness": 0.13,
+        "Coat Weight": 0.5,
+        "Coat Roughness": 0.03
+      }
+    },
+    {
+      "id": "brushed_champagne_gold",
+      "name_zh": "拉丝香槟金潮玩",
+      "name_en": "Brushed Champagne Gold",
+      "category": "vinyl_blindbox",
+      "description": "Soft luxury champagne gold with subtle anisotropic brushed highlight.",
+      "default_color": "#E6C785",
+      "bsdf": {
+        "Metallic": 0.96,
+        "Roughness": 0.24,
+        "Anisotropic": 0.5,
+        "Coat Weight": 0.15,
+        "Coat Roughness": 0.18
+      },
+      "bump": {"scale": 260.0, "detail": 6.0, "strength": 0.018}
+    },
+    {
+      "id": "soft_silicone_squishy",
+      "name_zh": "液态硅胶捏捏乐",
+      "name_en": "Soft Squishy Silicone",
+      "category": "vinyl_blindbox",
+      "description": "Plump gummy silicone with deep creamy subsurface glow and powdery matte skin.",
+      "default_color": "#FFD166",
+      "bsdf": {
+        "Roughness": 0.58,
+        "Specular IOR Level": 0.34,
+        "Subsurface Weight": 0.52,
+        "Subsurface Scale": 0.04,
+        "Subsurface Radius": [1.0, 0.72, 0.32],
+        "Sheen Weight": 0.25,
+        "Sheen Roughness": 0.5
+      }
+    },
+    {
+      "id": "hand_sculpted_clay",
+      "name_zh": "手捏超轻黏土",
+      "name_en": "Hand-Sculpted Clay",
+      "category": "clay_craft",
+      "description": "Organic stop-motion clay with tactile thumb-sculpted undulation and matte finish.",
+      "default_color": "#D97B48",
+      "bsdf": {
+        "Roughness": 0.72,
+        "Specular IOR Level": 0.28,
+        "Subsurface Weight": 0.18,
+        "Subsurface Scale": 0.022,
+        "Subsurface Radius": [1.0, 0.5, 0.3]
+      },
+      "dual_bump": {
+        "macro_scale": 6.5,
+        "macro_strength": 0.38,
+        "macro_distance": 0.055,
+        "micro_scale": 95.0,
+        "micro_strength": 0.22,
+        "micro_distance": 0.022,
+        "color_variation": 0.08
+      }
+    },
+    {
+      "id": "terracotta_pottery",
+      "name_zh": "素烧红陶土",
+      "name_en": "Unglazed Terracotta",
+      "category": "clay_craft",
+      "description": "Warm porous baked red clay with mottled kiln tones and gritty mineral micro-texture.",
+      "default_color": "#C46347",
+      "bsdf": {
+        "Roughness": 0.88,
+        "Specular IOR Level": 0.22
+      },
+      "dual_bump": {
+        "macro_scale": 14.0,
+        "macro_strength": 0.22,
+        "macro_distance": 0.035,
+        "micro_scale": 140.0,
+        "micro_strength": 0.34,
+        "micro_distance": 0.024,
+        "color_variation": 0.16
+      }
+    },
+    {
+      "id": "felt_wool_craft",
+      "name_zh": "羊毛毡手作",
+      "name_en": "Needle-Felted Wool",
+      "category": "clay_craft",
+      "description": "Coarse felted wool with pronounced grazing rim fuzz and organic fiber bump.",
+      "default_color": "#7CA999",
+      "bsdf": {
+        "Roughness": 0.96,
+        "Specular IOR Level": 0.08,
+        "Sheen Weight": 1.0,
+        "Sheen Roughness": 0.48
+      },
+      "velvet_rim": {"blend": 0.48, "lift": 1.55},
+      "dual_bump": {
+        "macro_scale": 20.0,
+        "macro_strength": 0.24,
+        "macro_distance": 0.032,
+        "micro_scale": 170.0,
+        "micro_strength": 0.36,
+        "micro_distance": 0.024
+      }
+    },
+    {
+      "id": "painted_wood_toy",
+      "name_zh": "哑光木雕玩具",
+      "name_en": "Painted Wooden Toy",
+      "category": "clay_craft",
+      "description": "Stylized wooden toy with organic cathedral wood rings and satin varnish.",
+      "default_color": "#D4A373",
+      "bsdf": {
+        "Roughness": 0.46,
+        "Specular IOR Level": 0.44,
+        "Coat Weight": 0.2,
+        "Coat Roughness": 0.26
+      },
+      "wood_grain": {"scale": 3.4, "distortion": 7.5, "color_mix": 0.32, "bump_strength": 0.08}
+    },
+    {
+      "id": "raw_birch_wood",
+      "name_zh": "原木白桦积木",
+      "name_en": "Natural Birch Wood Block",
+      "category": "clay_craft",
+      "description": "Pale Scandinavian birch wood block with gentle curved wood grain and matte touch.",
+      "default_color": "#EAD2AC",
+      "bsdf": {
+        "Roughness": 0.62,
+        "Specular IOR Level": 0.34
+      },
+      "wood_grain": {"scale": 4.2, "distortion": 5.8, "color_mix": 0.22, "bump_strength": 0.055}
+    },
+    {
+      "id": "matte_plaster_maquette",
+      "name_zh": "素模石膏白模",
+      "name_en": "Matte Plaster Maquette",
+      "category": "clay_craft",
+      "description": "Clean chalky studio clay/plaster ideal for blocking, silhouette checks, and sculptural renders.",
+      "default_color": "#E6E1D8",
+      "bsdf": {
+        "Roughness": 0.84,
+        "Specular IOR Level": 0.22,
+        "Subsurface Weight": 0.06,
+        "Subsurface Scale": 0.01
+      },
+      "bump": {"scale": 190.0, "detail": 6.0, "strength": 0.055}
+    },
+    {
+      "id": "craft_cardboard_paper",
+      "name_zh": "牛皮纸手工卡纸",
+      "name_en": "Kraft Cardboard Paper",
+      "category": "clay_craft",
+      "description": "Warm recycled kraft paper with dry cellulose fiber micro-grain.",
+      "default_color": "#C8A27A",
+      "bsdf": {
+        "Roughness": 0.9,
+        "Specular IOR Level": 0.16,
+        "Sheen Weight": 0.24,
+        "Sheen Roughness": 0.65
+      },
+      "bump": {"scale": 310.0, "detail": 8.0, "strength": 0.075}
+    },
+    {
+      "id": "pastel_origami_paper",
+      "name_zh": "折纸彩卡纸",
+      "name_en": "Pastel Origami Cardstock",
+      "category": "clay_craft",
+      "description": "Crisp matte colored craft paper for papercraft worlds and stylized foliage.",
+      "default_color": "#F7B7C8",
+      "bsdf": {
+        "Roughness": 0.82,
+        "Specular IOR Level": 0.2,
+        "Subsurface Weight": 0.1,
+        "Subsurface Scale": 0.01
+      },
+      "bump": {"scale": 240.0, "detail": 5.0, "strength": 0.035}
+    },
+    {
+      "id": "cork_board_craft",
+      "name_zh": "软木塞手作",
+      "name_en": "Natural Cork Texture",
+      "category": "clay_craft",
+      "description": "Organic porous cellular cork bark with irregular crevices for dioramas and stoppers.",
+      "default_color": "#BA8C5A",
+      "bsdf": {
+        "Roughness": 0.88,
+        "Specular IOR Level": 0.18
+      },
+      "cork": {"scale": 14.0, "crevice_color": "#5C3A21", "bump_strength": 0.38}
+    },
+    {
+      "id": "wax_candle_sculpture",
+      "name_zh": "蜡质微透雕塑",
+      "name_en": "Soft Beeswax Sculpture",
+      "category": "clay_craft",
+      "description": "Creamy translucent wax with deep warm subsurface scattering and gentle satin gloss.",
+      "default_color": "#F7E3AF",
+      "bsdf": {
+        "Roughness": 0.36,
+        "Specular IOR Level": 0.44,
+        "Subsurface Weight": 0.68,
+        "Subsurface Scale": 0.055,
+        "Subsurface Radius": [1.0, 0.78, 0.35]
+      },
+      "bump": {"scale": 30.0, "detail": 2.0, "strength": 0.025}
+    },
+    {
+      "id": "pixar_soft_skin",
+      "name_zh": "卡通柔光皮肤",
+      "name_en": "Stylized Soft Peach Skin",
+      "category": "character",
+      "description": "Warm stylized character skin with gentle red-shifted subsurface scattering and soft specular.",
+      "default_color": "#F7C5A8",
+      "bsdf": {
+        "Roughness": 0.44,
+        "Specular IOR Level": 0.42,
+        "Subsurface Weight": 0.42,
+        "Subsurface Scale": 0.028,
+        "Subsurface Radius": [1.0, 0.36, 0.2],
+        "Sheen Weight": 0.18,
+        "Sheen Roughness": 0.55
+      },
+      "bump": {"scale": 280.0, "detail": 4.0, "strength": 0.012}
+    },
+    {
+      "id": "warm_tan_skin",
+      "name_zh": "暖棕卡通皮肤",
+      "name_en": "Stylized Warm Tan Skin",
+      "category": "character",
+      "description": "Rich sun-kissed stylized skin tone with calibrated warm subsurface scatter.",
+      "default_color": "#C6865C",
+      "bsdf": {
+        "Roughness": 0.42,
+        "Specular IOR Level": 0.44,
+        "Subsurface Weight": 0.34,
+        "Subsurface Scale": 0.024,
+        "Subsurface Radius": [1.0, 0.38, 0.18],
+        "Sheen Weight": 0.16,
+        "Sheen Roughness": 0.52
+      },
+      "bump": {"scale": 280.0, "detail": 4.0, "strength": 0.012}
+    },
+    {
+      "id": "glossy_cartoon_eye",
+      "name_zh": "高光果冻眼珠",
+      "name_en": "Glossy Stylized Eye",
+      "category": "character",
+      "description": "Deep wet specular cartoon eyeball with crisp catchlight clearcoat.",
+      "default_color": "#1E2430",
+      "bsdf": {
+        "Roughness": 0.04,
+        "IOR": 1.48,
+        "Specular IOR Level": 0.72,
+        "Coat Weight": 1.0,
+        "Coat Roughness": 0.015,
+        "Coat IOR": 1.5
+      }
+    },
+    {
+      "id": "wet_tear_film",
+      "name_zh": "水润泪光眼膜",
+      "name_en": "Wet Tear Film",
+      "category": "character",
+      "description": "Pure refractive water meniscus (IOR 1.333) for glistening eyes, tears, and condensation drops.",
+      "default_color": "#FFFFFF",
+      "bsdf": {
+        "Roughness": 0.015,
+        "IOR": 1.333,
+        "Transmission Weight": 1.0,
+        "Specular IOR Level": 0.65,
+        "Coat Weight": 0.6,
+        "Coat Roughness": 0.01
+      }
+    },
+    {
+      "id": "soft_knit_fabric",
+      "name_zh": "针织毛衣布料",
+      "name_en": "Stylized Knit Sweater",
+      "category": "character",
+      "description": "Cozy stylized sweater knit with procedural woven micro-pattern and soft cloth sheen.",
+      "default_color": "#5B7DB1",
+      "bsdf": {
+        "Roughness": 0.88,
+        "Specular IOR Level": 0.14,
+        "Sheen Weight": 0.85,
+        "Sheen Roughness": 0.48
+      },
+      "weave": {"scale": 42.0, "bump_strength": 0.14, "color_variation": 0.12}
+    },
+    {
+      "id": "cotton_hoodie_cloth",
+      "name_zh": "卫衣纯棉布料",
+      "name_en": "Soft Cotton Hoodie",
+      "category": "character",
+      "description": "Matte jersey cotton fabric with cozy grazing velvet sheen for casual character outfits.",
+      "default_color": "#E07A7A",
+      "bsdf": {
+        "Roughness": 0.9,
+        "Specular IOR Level": 0.12,
+        "Sheen Weight": 0.75,
+        "Sheen Roughness": 0.5
+      },
+      "bump": {"scale": 420.0, "detail": 7.0, "strength": 0.06}
+    },
+    {
+      "id": "denim_stylized_cloth",
+      "name_zh": "卡通牛仔布",
+      "name_en": "Stylized Woven Denim",
+      "category": "character",
+      "description": "Indigo cartoon denim with tight cross-weave micro-texture and matte wear sheen.",
+      "default_color": "#43618C",
+      "bsdf": {
+        "Roughness": 0.84,
+        "Specular IOR Level": 0.2,
+        "Sheen Weight": 0.58,
+        "Sheen Roughness": 0.55
+      },
+      "weave": {"scale": 70.0, "bump_strength": 0.11, "color_variation": 0.15}
+    },
+    {
+      "id": "stylized_soft_hair",
+      "name_zh": "卡通丝柔发丝",
+      "name_en": "Stylized Soft Hair",
+      "category": "character",
+      "description": "Clean sculpted stylized hair with broad silky highlight and gentle anisotropy.",
+      "default_color": "#3C2A21",
+      "bsdf": {
+        "Roughness": 0.34,
+        "Specular IOR Level": 0.56,
+        "Anisotropic": 0.45,
+        "Anisotropic Rotation": 0.25,
+        "Sheen Weight": 0.28,
+        "Sheen Roughness": 0.38
+      },
+      "bump": {"scale": 75.0, "detail": 5.0, "strength": 0.03}
+    },
+    {
+      "id": "patent_leather_shoe",
+      "name_zh": "亮面漆皮鞋",
+      "name_en": "Glossy Patent Leather",
+      "category": "character",
+      "description": "Polished stylized shoe leather with crisp highlight reflections and subtle leather grain.",
+      "default_color": "#2B2D42",
+      "bsdf": {
+        "Roughness": 0.2,
+        "Specular IOR Level": 0.58,
+        "Coat Weight": 0.8,
+        "Coat Roughness": 0.08
+      },
+      "bump": {"scale": 160.0, "detail": 5.0, "strength": 0.025}
+    },
+    {
+      "id": "soft_rubber_sole",
+      "name_zh": "哑光橡胶鞋底",
+      "name_en": "Matte Toy Rubber",
+      "category": "character",
+      "description": "Grippy matte vulcanized rubber for sneaker soles, tires, and appliance gaskets.",
+      "default_color": "#4A5568",
+      "bsdf": {
+        "Roughness": 0.74,
+        "Specular IOR Level": 0.28
+      },
+      "bump": {"scale": 290.0, "detail": 6.0, "strength": 0.045}
+    },
+    {
+      "id": "enamel_appliance_metal",
+      "name_zh": "烤漆家电金属",
+      "name_en": "Enamel Coated Appliance",
+      "category": "scene_props",
+      "description": "Retro refrigerator and kitchen appliance enamel paint with glossy clearcoat over subtle metallic sheen.",
+      "default_color": "#CBE4DE",
+      "bsdf": {
+        "Metallic": 0.18,
+        "Roughness": 0.2,
+        "Specular IOR Level": 0.6,
+        "Coat Weight": 0.85,
+        "Coat Roughness": 0.05
+      },
+      "bump": {"scale": 80.0, "detail": 2.0, "strength": 0.008}
+    },
+    {
+      "id": "brushed_stainless_steel",
+      "name_zh": "拉丝不锈钢五金",
+      "name_en": "Brushed Stainless Steel",
+      "category": "scene_props",
+      "description": "Clean kitchen hardware metal for handles, faucets, hinges, and utensils.",
+      "default_color": "#C2CCD6",
+      "bsdf": {
+        "Metallic": 0.98,
+        "Roughness": 0.22,
+        "Anisotropic": 0.55
+      },
+      "bump": {"scale": 300.0, "detail": 6.0, "strength": 0.015}
+    },
+    {
+      "id": "clear_beverage_glass",
+      "name_zh": "透明饮料玻璃瓶",
+      "name_en": "Clear Beverage Glass",
+      "category": "scene_props",
+      "description": "Clean stylized bottle glass with crisp reflections and subtle tint.",
+      "default_color": "#EBF7F5",
+      "bsdf": {
+        "Roughness": 0.03,
+        "IOR": 1.5,
+        "Transmission Weight": 0.96,
+        "Specular IOR Level": 0.6,
+        "Coat Weight": 0.35,
+        "Coat Roughness": 0.02
+      }
+    },
+    {
+      "id": "amber_soda_glass",
+      "name_zh": "琥珀汽水玻璃瓶",
+      "name_en": "Tinted Amber Soda Glass",
+      "category": "scene_props",
+      "description": "Warm caramel-amber translucent glass for soda bottles, honey jars, and lanterns.",
+      "default_color": "#E08E36",
+      "bsdf": {
+        "Roughness": 0.04,
+        "IOR": 1.52,
+        "Transmission Weight": 0.92,
+        "Coat Weight": 0.45,
+        "Coat Roughness": 0.02
+      }
+    },
+    {
+      "id": "warm_wood_floor",
+      "name_zh": "暖色调木地板",
+      "name_en": "Warm Stylized Wood Floor",
+      "category": "scene_props",
+      "description": "Cozy stylized hardwood flooring with rich cathedral wood grain and satin polish.",
+      "default_color": "#B88454",
+      "bsdf": {
+        "Roughness": 0.34,
+        "Specular IOR Level": 0.48,
+        "Coat Weight": 0.26,
+        "Coat Roughness": 0.2
+      },
+      "wood_grain": {"scale": 2.8, "distortion": 8.5, "color_mix": 0.36, "bump_strength": 0.075}
+    },
+    {
+      "id": "soft_pastel_wall",
+      "name_zh": "马卡龙哑光墙漆",
+      "name_en": "Soft Pastel Painted Wall",
+      "category": "scene_props",
+      "description": "Clean matte architectural wall with subtle plaster grain so interiors never look flat.",
+      "default_color": "#F3E9DD",
+      "bsdf": {
+        "Roughness": 0.78,
+        "Specular IOR Level": 0.28
+      },
+      "bump": {"scale": 110.0, "detail": 5.0, "strength": 0.025}
+    },
+    {
+      "id": "glazed_kitchen_tile",
+      "name_zh": "亮面厨房瓷砖",
+      "name_en": "Glazed Ceramic Tile",
+      "category": "scene_props",
+      "description": "Fresh pastel-blue glazed ceramic backsplash tile with mirror-smooth top coat.",
+      "default_color": "#D4ECF2",
+      "bsdf": {
+        "Roughness": 0.1,
+        "Specular IOR Level": 0.62,
+        "Coat Weight": 0.95,
+        "Coat Roughness": 0.03
+      }
+    },
+    {
+      "id": "terrazzo_countertop",
+      "name_zh": "水磨石台面",
+      "name_en": "Stylized Terrazzo Stone",
+      "category": "scene_props",
+      "description": "Trendy terrazzo countertop with angular multi-color stone chips and satin polish.",
+      "default_color": "#ECE6DC",
+      "bsdf": {
+        "Roughness": 0.24,
+        "Specular IOR Level": 0.54,
+        "Coat Weight": 0.4,
+        "Coat Roughness": 0.12
+      },
+      "terrazzo": {"scale": 9.5, "chips": ["#D67862", "#4F6D7A", "#C7A66B"], "bump_strength": 0.035}
+    },
+    {
+      "id": "matte_food_packaging",
+      "name_zh": "食品哑光纸盒",
+      "name_en": "Matte Printed Carton",
+      "category": "scene_props",
+      "description": "Soft laminated food carton and milk-box surface with controlled satin sheen.",
+      "default_color": "#F4A261",
+      "bsdf": {
+        "Roughness": 0.56,
+        "Specular IOR Level": 0.36,
+        "Coat Weight": 0.12,
+        "Coat Roughness": 0.32
+      },
+      "bump": {"scale": 210.0, "detail": 4.0, "strength": 0.02}
+    },
+    {
+      "id": "fresh_fruit_peel",
+      "name_zh": "卡通果皮表皮",
+      "name_en": "Waxy Stylized Fruit Peel",
+      "category": "scene_props",
+      "description": "Juicy citrus/fruit skin with cellular dimples, warm SSS, and natural waxy coat.",
+      "default_color": "#F2B705",
+      "bsdf": {
+        "Roughness": 0.38,
+        "Specular IOR Level": 0.5,
+        "Subsurface Weight": 0.22,
+        "Subsurface Scale": 0.02,
+        "Coat Weight": 0.45,
+        "Coat Roughness": 0.16
+      },
+      "dimple": {"scale": 34.0, "strength": 0.16}
+    },
+    {
+      "id": "abs_glossy_brick",
+      "name_zh": "高光 ABS 积木塑料",
+      "name_en": "Glossy ABS Toy Brick",
+      "category": "brick_fx",
+      "description": "Crisp molded ABS plastic with bright toy specular and clean surface bounce.",
+      "default_color": "#E63946",
+      "bsdf": {
+        "Roughness": 0.14,
+        "IOR": 1.54,
+        "Specular IOR Level": 0.62,
+        "Subsurface Weight": 0.04,
+        "Subsurface Scale": 0.008,
+        "Coat Weight": 0.45,
+        "Coat Roughness": 0.06
+      }
+    },
+    {
+      "id": "matte_modular_block",
+      "name_zh": "哑光低多边形积木",
+      "name_en": "Matte Low-Poly Block",
+      "category": "brick_fx",
+      "description": "Clean tactile matte plastic block ideal for low-poly dioramas and isometric worlds.",
+      "default_color": "#457B9D",
+      "bsdf": {
+        "Roughness": 0.52,
+        "Specular IOR Level": 0.38,
+        "Subsurface Weight": 0.05,
+        "Subsurface Scale": 0.01
+      }
+    },
+    {
+      "id": "toon_cel_gradient",
+      "name_zh": "三渲二柔光色块",
+      "name_en": "Stylized Soft Toon Color",
+      "category": "brick_fx",
+      "description": "Ultra-clean punchy cartoon color surface with suppressed glare for graphic readability.",
+      "default_color": "#FF9F1C",
+      "bsdf": {
+        "Roughness": 0.72,
+        "Specular IOR Level": 0.16,
+        "Subsurface Weight": 0.1,
+        "Subsurface Scale": 0.015,
+        "Sheen Weight": 0.22,
+        "Sheen Roughness": 0.4
+      }
+    },
+    {
+      "id": "holographic_foil",
+      "name_zh": "全息镭射炫彩",
+      "name_en": "Holographic Iridescent Foil",
+      "category": "brick_fx",
+      "description": "High-impact rainbow metallic coating shifting across cyan, violet, magenta, and gold.",
+      "default_color": "#C7A8FF",
+      "bsdf": {
+        "Metallic": 0.88,
+        "Roughness": 0.18,
+        "Coat Weight": 0.95,
+        "Coat Roughness": 0.04,
+        "Thin Film Thickness": 580.0,
+        "Thin Film IOR": 1.65
+      },
+      "iridescent": {
+        "blend": 0.48,
+        "stops": [[0.0, "#7CE8FF"], [0.38, "#C68CFF"], [0.72, "#FF78C8"], [0.96, "#FFE07D"]]
+      }
+    },
+    {
+      "id": "crystal_ice_cube",
+      "name_zh": "通透冰块晶体",
+      "name_en": "Refractive Crystal Ice",
+      "category": "brick_fx",
+      "description": "Cool glacial ice (IOR 1.31) with organic frozen surface ripples and crisp wet shine.",
+      "default_color": "#C8F4FF",
+      "bsdf": {
+        "Roughness": 0.08,
+        "IOR": 1.31,
+        "Transmission Weight": 0.95,
+        "Coat Weight": 0.65,
+        "Coat Roughness": 0.02
+      },
+      "bump": {"scale": 14.0, "detail": 4.0, "strength": 0.08}
+    },
+    {
+      "id": "golden_coin_prop",
+      "name_zh": "卡通金币道具",
+      "name_en": "Stylized Game Gold Coin",
+      "category": "brick_fx",
+      "description": "Vibrant saturated cartoon gold with smooth satin-bright sheen that pops under studio light.",
+      "default_color": "#FFD65A",
+      "bsdf": {
+        "Metallic": 0.96,
+        "Roughness": 0.22,
+        "Coat Weight": 0.4,
+        "Coat Roughness": 0.08
+      }
+    },
+    {
+      "id": "copper_steampunk_metal",
+      "name_zh": "复古红铜金属",
+      "name_en": "Warm Stylized Copper",
+      "category": "brick_fx",
+      "description": "Rich brushed red copper for vintage gadgets, pipes, and cozy robot joints.",
+      "default_color": "#C87551",
+      "bsdf": {
+        "Metallic": 0.98,
+        "Roughness": 0.26,
+        "Anisotropic": 0.4
+      },
+      "bump": {"scale": 180.0, "detail": 5.0, "strength": 0.025}
+    },
+    {
+      "id": "obsidian_glossy_stone",
+      "name_zh": "黑曜石光面石",
+      "name_en": "Polished Stylized Obsidian",
+      "category": "brick_fx",
+      "description": "Deep jet-black polished stone with subtle chipped micro-relief and crisp edge catchlights.",
+      "default_color": "#232834",
+      "bsdf": {
+        "Roughness": 0.14,
+        "Specular IOR Level": 0.66,
+        "Coat Weight": 0.85,
+        "Coat Roughness": 0.05
+      },
+      "bump": {"scale": 28.0, "detail": 4.0, "strength": 0.03}
+    },
+    {
+      "id": "emissive_neon_accent",
+      "name_zh": "霓虹薄荷发光",
+      "name_en": "Emissive Neon Mint",
+      "category": "brick_fx",
+      "description": "Clean glowing mint accent light for screens, indicators, magic props, and signage.",
+      "default_color": "#6EF08A",
+      "bsdf": {
+        "Roughness": 0.22,
+        "Emission Strength": 2.2
+      },
+      "emission_matches_base": true
+    },
+    {
+      "id": "emissive_warm_lamp",
+      "name_zh": "暖黄台灯灯罩",
+      "name_en": "Warm Cozy Lamp Glow",
+      "category": "brick_fx",
+      "description": "Soft amber glowing frosted lamp shade or bulb for warm interior storytelling.",
+      "default_color": "#FFD275",
+      "bsdf": {
+        "Roughness": 0.35,
+        "Emission Strength": 2.0
+      },
+      "emission_matches_base": true
+    }
+  ],
+  "lighting": [
+    {
+      "id": "blindbox_studio_softbox",
+      "name_zh": "盲盒三点柔光棚拍",
+      "name_en": "Blindbox 3-Point Softbox Studio",
+      "description": "Balanced warm key + cool soft fill + overhead wrap + crisp rim light for vinyl and metallic toys.",
+      "world_color": "#2A3242",
+      "world_strength": 0.65,
+      "exposure": 0.0,
+      "lights": [
+        {"name": "Key_Softbox", "type": "AREA", "shape": "RECTANGLE", "size": 3.8, "size_y": 2.6, "energy": 230.0, "color": "#FFF4E4", "location": [3.2, -3.4, 3.6]},
+        {"name": "Fill_Softbox", "type": "AREA", "shape": "RECTANGLE", "size": 4.6, "size_y": 3.0, "energy": 115.0, "color": "#DCEBFF", "location": [-3.8, -2.6, 2.2]},
+        {"name": "Overhead_Wrap", "type": "AREA", "shape": "RECTANGLE", "size": 5.2, "size_y": 3.6, "energy": 90.0, "color": "#F2F6FF", "location": [0.0, -1.8, 4.8]},
+        {"name": "Rim_Accent", "type": "AREA", "shape": "DISK", "size": 2.0, "energy": 185.0, "color": "#FFFFFF", "location": [-1.4, 3.6, 3.2]}
+      ]
+    },
+    {
+      "id": "pixar_warm_kitchen",
+      "name_zh": "皮克斯暖调室内光",
+      "name_en": "Warm Stylized Interior",
+      "description": "Inviting golden overhead + window bounce + soft cool sky fill for cozy domestic shorts.",
+      "world_color": "#B8D0EB",
+      "world_strength": 0.35,
+      "exposure": 0.1,
+      "lights": [
+        {"name": "Kitchen_Key", "type": "AREA", "shape": "RECTANGLE", "size": 3.0, "size_y": 3.0, "energy": 260.0, "color": "#FFE4BD", "location": [2.8, -2.5, 4.2]},
+        {"name": "Window_Bounce", "type": "AREA", "shape": "RECTANGLE", "size": 4.0, "size_y": 2.5, "energy": 110.0, "color": "#E4F0FF", "location": [-4.0, -1.2, 2.4]},
+        {"name": "Warm_Rim", "type": "AREA", "shape": "DISK", "size": 1.5, "energy": 130.0, "color": "#FFD29D", "location": [0.8, 3.4, 2.8]}
+      ]
+    },
+    {
+      "id": "fridge_cool_warm_contrast",
+      "name_zh": "冷暖撞色内透光",
+      "name_en": "Cool-Interior vs Warm-Room Contrast",
+      "description": "Signature cool cyan interior spill against warm ambient room fill for comedic reveal shots.",
+      "world_color": "#261E1B",
+      "world_strength": 0.25,
+      "exposure": 0.05,
+      "lights": [
+        {"name": "Cool_Spill", "type": "AREA", "shape": "RECTANGLE", "size": 1.6, "size_y": 2.2, "energy": 210.0, "color": "#B8ECFF", "location": [-2.4, -2.0, 2.0]},
+        {"name": "Warm_Room_Key", "type": "AREA", "shape": "DISK", "size": 3.2, "energy": 175.0, "color": "#FFD4A3", "location": [3.4, -3.0, 3.8]},
+        {"name": "Back_Separator", "type": "AREA", "shape": "DISK", "size": 1.4, "energy": 120.0, "color": "#8FD3FF", "location": [0.5, 3.5, 2.6]}
+      ]
+    },
+    {
+      "id": "morning_window_pastel",
+      "name_zh": "清晨治愈窗光",
+      "name_en": "Pastel Morning Sunlight",
+      "description": "Crisp angled morning sun with creamy ambient fill for bright slice-of-life 3D animation.",
+      "world_color": "#DFECFF",
+      "world_strength": 0.55,
+      "exposure": 0.0,
+      "lights": [
+        {"name": "Morning_Sun", "type": "SUN", "angle": 0.08, "energy": 3.2, "color": "#FFF1D6", "location": [4.0, -3.0, 5.0]},
+        {"name": "Cream_Fill", "type": "AREA", "shape": "RECTANGLE", "size": 4.5, "size_y": 3.0, "energy": 90.0, "color": "#FFF8EE", "location": [-3.5, -2.5, 2.2]}
+      ]
+    },
+    {
+      "id": "dramatic_comedy_spot",
+      "name_zh": "喜剧悬疑单束聚光",
+      "name_en": "Dramatic Comedy Spotlight",
+      "description": "High-contrast overhead spotlight with subtle dark-blue ambient for punchline reaction holds.",
+      "world_color": "#0C1018",
+      "world_strength": 0.16,
+      "exposure": 0.15,
+      "lights": [
+        {"name": "Drama_Spot", "type": "SPOT", "spot_size": 0.68, "spot_blend": 0.42, "shadow_soft_size": 0.35, "energy": 480.0, "color": "#FFF2DC", "location": [1.4, -2.2, 4.6]},
+        {"name": "Subtle_Edge", "type": "AREA", "shape": "DISK", "size": 1.6, "energy": 75.0, "color": "#89B4FA", "location": [-2.8, 2.8, 2.4]}
+      ]
+    },
+    {
+      "id": "clay_stopmotion_topsoft",
+      "name_zh": "黏土定格顶侧柔光",
+      "name_en": "Stop-Motion Miniature Top-Side Rig",
+      "description": "Overhead miniature stage softbox that accentuates handmade clay bumps and grounded contact shadows.",
+      "world_color": "#28231E",
+      "world_strength": 0.3,
+      "exposure": 0.0,
+      "lights": [
+        {"name": "Overhead_Scrim", "type": "AREA", "shape": "RECTANGLE", "size": 2.6, "size_y": 2.6, "energy": 200.0, "color": "#FFF0DA", "location": [0.8, -1.6, 4.2]},
+        {"name": "Side_Raker", "type": "AREA", "shape": "RECTANGLE", "size": 1.2, "size_y": 2.4, "energy": 140.0, "color": "#FFE0B5", "location": [3.8, -0.6, 1.8]},
+        {"name": "Cool_Shadow_Fill", "type": "AREA", "shape": "DISK", "size": 3.0, "energy": 65.0, "color": "#C9DCFF", "location": [-3.6, -2.0, 2.0]}
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "id": "shorts_vertical_hero",
+      "name_zh": "9:16 竖屏主角中景",
+      "name_en": "9:16 Vertical Shorts Hero Medium",
+      "description": "50mm vertical framing tuned for YouTube Shorts / Reels / TikTok character comedy.",
+      "resolution": [1080, 1920],
+      "lens_mm": 50.0,
+      "location": [0.0, -4.6, 1.25],
+      "target": [0.0, 0.0, 0.95],
+      "dof_fstop": 4.0
+    },
+    {
+      "id": "emotion_closeup_dof",
+      "name_zh": "情绪表情特写浅景深",
+      "name_en": "85mm Emotional Close-Up with Shallow DoF",
+      "description": "Portrait telephoto lens with creamy background blur for teary eyes and reaction beats.",
+      "resolution": [1080, 1920],
+      "lens_mm": 85.0,
+      "location": [0.35, -2.8, 1.35],
+      "target": [0.0, 0.0, 1.25],
+      "dof_fstop": 2.0
+    },
+    {
+      "id": "comedy_locked_wide",
+      "name_zh": "喜剧定格锁定全景",
+      "name_en": "35mm Locked-Off Physical Comedy Wide",
+      "description": "Stable wide stage camera with breathing room for slapstick entrances, doors, and chases.",
+      "resolution": [1080, 1920],
+      "lens_mm": 35.0,
+      "location": [0.0, -6.2, 1.45],
+      "target": [0.0, 0.0, 1.0],
+      "dof_fstop": 5.6
+    },
+    {
+      "id": "turntable_showcase",
+      "name_zh": "16:9 角色质感展示机位",
+      "name_en": "16:9 Low-Distortion Showcase Camera",
+      "description": "65mm widescreen camera for clean character approval, turnaround checks, and presentation renders.",
+      "resolution": [1920, 1080],
+      "lens_mm": 65.0,
+      "location": [0.0, -4.8, 1.2],
+      "target": [0.0, 0.0, 0.95],
+      "dof_fstop": 4.0
+    }
+  ],
+  "motions": [
+    {
+      "id": "squash_and_stretch",
+      "name_zh": "挤压拉伸弹性",
+      "name_en": "Volume-Preserving Squash & Stretch",
+      "category": "physics",
+      "description": "Classic cartoon volume-preserving compression, vertical stretch, overshoot settle, and return.",
+      "default_duration_frames": 18,
+      "default_intensity": 0.24
+    },
+    {
+      "id": "inertia_rebound",
+      "name_zh": "碰撞惯性回弹",
+      "name_en": "Impact Inertia Rebound",
+      "category": "physics",
+      "description": "Door slam or impact overshoot followed by decaying damped rebound oscillations on a chosen local axis.",
+      "default_duration_frames": 20,
+      "default_intensity": 0.35,
+      "default_axis": "Z"
+    },
+    {
+      "id": "anticipation_pop",
+      "name_zh": "预备蓄力弹起",
+      "name_en": "Anticipation Crouch & Pop",
+      "category": "physics",
+      "description": "Downward squash anticipation, explosive upward pop with stretch, and cushioned landing.",
+      "default_duration_frames": 24,
+      "default_intensity": 0.45
+    },
+    {
+      "id": "jelly_wobble",
+      "name_zh": "果冻余震摇晃",
+      "name_en": "Damped Jelly Wobble",
+      "category": "physics",
+      "description": "Multi-cycle decaying elastic wobble for soft toys, props, and sudden stops.",
+      "default_duration_frames": 28,
+      "default_intensity": 0.16
+    },
+    {
+      "id": "idle_breath_loop",
+      "name_zh": "呼吸起伏循环",
+      "name_en": "Subtle Stylized Breathing Loop",
+      "category": "character",
+      "description": "Gentle periodic volume-preserving breathing motion so held characters stay alive.",
+      "default_duration_frames": 48,
+      "default_intensity": 0.035
+    },
+    {
+      "id": "chibi_walk_bounce",
+      "name_zh": "Q版小碎步弹跳",
+      "name_en": "Chibi Step Bounce & Waddle",
+      "category": "character",
+      "description": "Bouncy double-frequency step hop paired with playful side-to-side waddle roll.",
+      "default_duration_frames": 32,
+      "default_intensity": 0.14
+    },
+    {
+      "id": "startle_hop",
+      "name_zh": "受惊原地弹起",
+      "name_en": "Startled Reaction Hop",
+      "category": "character",
+      "description": "Instant pop into mid-air hangtime followed by crisp cushioned landing.",
+      "default_duration_frames": 20,
+      "default_intensity": 0.38
+    },
+    {
+      "id": "comedic_hold",
+      "name_zh": "喜剧定格顿帧",
+      "name_en": "Comedic Deadpan Hold",
+      "category": "rhythm",
+      "description": "Locks current transform cleanly across a beat interval using flat tangents for comic timing.",
+      "default_duration_frames": 18,
+      "default_intensity": 1.0
+    },
+    {
+      "id": "head_tilt_sympathy",
+      "name_zh": "委屈疑惑歪头抬头",
+      "name_en": "Sympathetic Head Lift & Tilt",
+      "category": "character",
+      "description": "Expressive slow-in head lift with subtle emotional tilt and lingering settle.",
+      "default_duration_frames": 26,
+      "default_intensity": 0.22
+    },
+    {
+      "id": "impact_camera_shake",
+      "name_zh": "碰撞镜头微震",
+      "name_en": "Decaying Impact Camera Shake",
+      "category": "rhythm",
+      "description": "High-frequency decaying camera shake keyed onto a camera object to sell hits and door slams.",
+      "default_duration_frames": 14,
+      "default_intensity": 0.08
+    }
+  ]
+}
